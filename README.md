@@ -2,6 +2,8 @@
 
 Proyecto consolidado para la **Evaluación Final Transversal (EFT)** de ITY1102. Entrena un recomendador **SVD** (`scikit-surprise`) con interacciones usuario-producto, expone una API REST en **FastAPI** (con Swagger `/docs`, autenticación `x-api-key`, rate limiting, caché TTL y observabilidad JSON/métricas) y presenta recomendaciones en tiempo real, productos complementarios, monitoreo y suite de pruebas desde **Streamlit**.
 
+Video de demostración: [ShopFast RecSys — Despliegue en AWS EC2, API FastAPI, Dashboard Streamlit y Pruebas (EFT ITY1102)](https://www.youtube.com/watch?v=HBns1I6CKsY)
+
 ## Requisitos
 
 - Python 3.11
