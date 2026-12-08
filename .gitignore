@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+venv/
+.env
+*.log
+.pytest_cache/
+.streamlit/secrets.toml
+model/*.pkl
+data/*.csv
+data/*.jsonl
+models/*.pkl
+deploy/certs/*.pem
